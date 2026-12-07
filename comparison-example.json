@@ -1,0 +1,45 @@
+{
+  "baseline_games": 24,
+  "candidate_games": 24,
+  "paired_sets": 12,
+  "unpaired_baseline_games": 0,
+  "unpaired_candidate_games": 0,
+  "groups": [
+    {
+      "rules": "s3.0.1",
+      "rules_hash": "9b40fd0b",
+      "opponent": "brawler",
+      "version": "v1",
+      "sets": 4,
+      "baseline": 2.0,
+      "candidate": 8.0,
+      "better": 3,
+      "unchanged": 1,
+      "worse": 0
+    },
+    {
+      "rules": "s3.0.1",
+      "rules_hash": "9b40fd0b",
+      "opponent": "holder",
+      "version": "v1",
+      "sets": 4,
+      "baseline": 0.0,
+      "candidate": 8.0,
+      "better": 4,
+      "unchanged": 0,
+      "worse": 0
+    },
+    {
+      "rules": "s3.0.1",
+      "rules_hash": "9b40fd0b",
+      "opponent": "hunter",
+      "version": "v1",
+      "sets": 4,
+      "baseline": 3.0,
+      "candidate": 6.0,
+      "better": 3,
+      "unchanged": 0,
+      "worse": 1
+    }
+  ]
+}
